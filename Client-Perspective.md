@@ -4,6 +4,5 @@ The South Cumberland Health Network is a non-profit organization that works to r
 
 # Attachments
 
-Client Perspective Powerpoint:
 [Client Report Slides.pdf](https://github.com/sewaneedata/ER/files/9162004/Client.Report.Slides.pdf)
  
