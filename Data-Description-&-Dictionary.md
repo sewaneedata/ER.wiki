@@ -69,7 +69,7 @@ The following is a detailed description of the columns used in the data set and 
 **TN_Co_Unk:** Indicator if patient county is unknown.
 **MS_MDC:** Major Diagnostic Category for the patient visit.
 
-## Important Vocabulary
+# Important Vocabulary
 
 **Ambulatory Care Sensitive Conditions (ACSC):** Health condition diagnoses for which timely and effective outpatient care can help to reduce the risks of hospitalizations.
 **Ambulatory Care:** Patient is able to move around and walk; outpatient care.
