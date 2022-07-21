@@ -1,1 +1,1 @@
-h
+Our team is investigating trends in ER overuse on the South Cumberland Plateau in Tennessee in order to identify some potential service gaps between community health needs and existing health care services in the area. Our findings will inform the South Cumberland Health Network's advocacy moving forward, aimed at addressing these service gaps.
