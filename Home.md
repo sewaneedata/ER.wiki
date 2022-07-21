@@ -1,5 +1,7 @@
 # Project Summary
 
+***
+
 The South Cumberland Plateau (SCP) is made up of three counties, Grundy, Franklin, and Marion, all of which are defined as "medically underserved" by the Health Resources and Services Administration. This means that the area lacks the primary health care services and providers necessary to sufficiently meet community needs. Our partner, the South Cumberland Health Network (SCHN), wants to understand _how_ these communities are medically underserved.
 
 Research has shown that across the United States, citizens are increasingly seeking primary and urgent care at emergency rooms, something called "ER overuse". Links have been found between ER overuse and the inaccessibility of health care services in a community, making investigating trends in ER use a helpful tool for understanding the status and adequacy of health care. Our work throughout this project has been dedicated to investigating trends in ER use from the South Cumberland Plateau in order to better understand how the community is medically underserved. The insight gained from our findings will inform the South Cumberland Health Network's advocacy moving forward aimed at closing the health care service gaps in this community.
@@ -7,8 +9,8 @@ Research has shown that across the United States, citizens are increasingly seek
 
 # Project Contributors
 
-* Ellie Davis C' 23
+***
 
-* Jenna Lusk C' 25
-
-* Kenedi Clinton C' 24
+* Ellie Davis C' 23: Senior at Sewanee: The University of the South, pursuing majors in Political Science and Women’s & Gender Studies.
+* Jenna Lusk C' 25: Sophomore at Purdue University pursuing a major in Computer Information Technology, with minors in Design & Innovation and Organizational Leadership.
+* Kenedi Clinton C' 24: Junior student-athlete at Sewanee: The University of The South. Pursuing a Biology major, Rhetoric minor, and a Civic and Global Leadership certificate.
