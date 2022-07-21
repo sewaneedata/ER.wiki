@@ -42,43 +42,77 @@ This file is needed to run any maps in the dashboard. You can access these files
 The following is a detailed description of the columns used in the data set and their meaning.
 
 **File_Type:** Indicates whether the visit was inpatient or outpatient.
+
 **Hospital_ID:** Hospital Identification Number.
+
 **Type_Bill:** 4 digit code describing what kind of hospital the visited facility is.
+
 **Patient_Zip:** Patient Zipcode.
+
 **Patient_Sex:** Sex of patient.
+
 **Admission_Type:** Code indicating the priority of the admission or visit.
+
 **Admission_Source:** The point of origin of this admission.
+
 **Patient_Discharge_Status:** Location in which patient was discharged to. 
+
 **Creation_dt:** Date the bill was created or prepared for submission.
+
 **Total_Tot_Chrg:** Total for all the Total Charges by Revenue Code Fields for the bill (both covered and non-covered charges).
-**Total_Non_Cvrd_Chrg:** Total cost not covered by Insurance.       
+
+**Total_Non_Cvrd_Chrg:** Total cost not covered by Insurance.    
+   
 **Primary_Payer_Class_Cd - Tertiary_Payer_Class_Cd:** Name or type of payer organization from which the hospital first expects some payment for the bill.
+
 **Primary_Patient_Rel_Insr - Tertiary_Patient_Rel_Insr:** Patients relationship to the insured.
+
 **Diag1:** ICD-10-CM code is describing the principal diagnosis at the time of admission or develop subsequently.   
+
 **Patient_Reason_Visit1 - Patient_Reason_Visit3:** ICD-10 codes of patient’s reason for visit.
+
 **JARID:** Joint Annual Report ID, used for hospital identification.
+
 **Patient_Race_Ethnicity:** Race and Ethnicity of patient.
-**Type_ER_Visit:** Hospital distinguishing if visit was non-emergency, urgent, or emergency.       
+
+**Type_ER_Visit:** Hospital distinguishing if visit was non-emergency, urgent, or emergency.    
+   
 **Outcome_ER_Visit:** Distinguishing if patient was treated in ER.
+
 **Patient_ID:** Patient ID from hospital.
-**TN_Co_Res:** County of patient residence.  
+
+**TN_Co_Res:** County of patient residence. 
+ 
 **Race:** Race of patient.
+
 **Age:** Age of patient.
-**ER_Record_Flag:** Indicator if patient was in the Emergency Room.            
-**TN_Res_Flag:** Indicator if patient is a TN resident.
-**TN_Co_Unk:** Indicator if patient county is unknown.
+
+**ER_Record_Flag:** Indicator if the patient was in the Emergency Room. 
+           
+**TN_Res_Flag:** Indicator if the patient is a TN resident.
+
+**TN_Co_Unk:** Indicator if the patient county is unknown.
+
 **MS_MDC:** Major Diagnostic Category for the patient visit.
 
 # Important Vocabulary
 
 **Ambulatory Care Sensitive Conditions (ACSC):** Health condition diagnoses for which timely and effective outpatient care can help to reduce the risks of hospitalizations.
+
 **Ambulatory Care:** Patient is able to move around and walk; outpatient care.
+
 **Outpatient Care:** Any service without being admitted into a hospital; Ex: X-rays, routine physicals, cancer treatments, etc.
+
 **Acuity:** Level of severity of an illness.
+
 **Patient Acuity:** Measurement of intensity of nursing care needed for a patient; level of attention a patient needs.
+
 **Non-Emergent/Low-Acuity Conditions:** Semi-Urgent or non-urgent conditions that require a low amount of nursing care and attention.
+
 **ER Overuse:** Using the ER for non-emergent or ambulatory care-sensitive conditions.
+
 **ICD-10 Codes:** International Classification of Diseases system used to clarify and code all diagnoses, symptoms, and procedures recorded with hospital care.
+
 **South Cumberland Plateau:** South Cumberland Health Network defines the South Cumberland Plateau as the area that it serves, which encompasses all of Grundy county and parts of Marion and Franklin counties. The following link visualizes this area.
 
 [South Cumberland Plateau map.png.pdf](https://github.com/sewaneedata/ER/files/9162225/South.Cumberland.Plateau.map.png.pdf)
