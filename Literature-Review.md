@@ -1,3 +1,5 @@
+# Report
+
 _The Relationship Between ER Overuse and Medically Underserved Areas_
 
 Concern has grown in recent years regarding the potential overuse of emergency departments, especially in rural parts of the country where access to primary care health services is often limited (U.S. Department of Health and Human Services 2021). In 2019, a study found that ER overuse in rural America has increased by 50% between 2005 and 2016 (Greenwood-Ericksen and Kocher 2019). Overuse in this context can be characterized either as using the ER for non-emergencies, or using the ER to treat emergencies for ambulatory care sensitive (ACS) conditions, which can be prevented with consistent primary care (Sarmento et al. 2020). Investigating trends in emergency room overuse can provide us with helpful insight into the status and adequacy of primary care health services in communities as evidenced by the recent surge in ER overuse studies across the nation (Barnes 2022; Greenwood-Ericksen and Kocher 2019; Ridley 2021; USDHHS 2021).
@@ -14,7 +16,8 @@ _Investigating ER Overuse on the Plateau_
 
 As a result of the South Cumberland Plateau’s health and economic status, coupled with the lack of primary care health resources available to meet the needs of the community, it’s hypothesized that the community defaults on other resources to get the primary care they need. Because recent studies have used ER discharge data to investigate gaps in health care services in other areas on both a national and regional level, the South Cumberland Health Network (SCHN), hypothesizes that we can do the same in order to better understand how the South Cumberland Plateau is medically underserved. SCHN suspects ER overuse and is working to find a solution to provide people in Grundy County and the surrounding area with the medical services needed to adequately serve those communities. We intend to use hospital discharge data to identify ER overuse with the help of ACS specific ICD-10 codes and then to search for trends that may highlight gaps in the health care services available in Grundy County and the surrounding area. From here we can provide the SCHN with knowledge of the Plateau’s health care access barriers to inform their advocacy moving forwards aimed at addressing these barriers.
 
+# Attachments
 
 [Reference list.pdf](https://github.com/sewaneedata/ER/files/9162516/Reference.list.pdf)
 
-PowerPoint: [Lit Review Slides.pdf](https://github.com/sewaneedata/ER/files/9162344/Lit.Review.Slides.pdf)
+[Lit Review Slides.pdf](https://github.com/sewaneedata/ER/files/9162344/Lit.Review.Slides.pdf)
