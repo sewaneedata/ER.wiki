@@ -1,11 +1,11 @@
 The following is a detailed list of specific goals and our criteria for evaluating their completion for the data analysis and final deliverable. 
-
+#
 **Bare Minimum:** Deliverables that must be completed this summer.
 
 * Determine whether or not ERs on the SCP are being overused by using ICD-10 codes to differentiate emergency hospitalizations vs. ACSC hospitalizations that could have been prevented vs. low acuity non-emergent hospitalizations.
 * Create an interactive dashboard that is user-friendly.
 * Write reproducible code.
-
+#
 **Aspirational:** Deliverables that we hope to achieve.
 * _NOTE:_ These aspirations are really only possible if we find proof in the data that residents of the SCP are overusing ERs, which we hypothesize we will due to national trends regarding ER overuse in rural, medically underserved areas.
 
