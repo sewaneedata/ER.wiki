@@ -12,19 +12,18 @@ The following is a detailed list of specific goals and our criteria for evaluati
 * _NOTE:_ These aspirations are really only possible if we find proof in the data that residents of the SCP are overusing ERs, which we hypothesize we will due to national trends regarding ER overuse in rural, medically underserved areas.
 
 * Investigate trends regarding how ERs are being overused:
- * For which specific primary care services, such as chronic, mental, and dental health services,
- * The demographics of patients,
- * From which specific zip codes patients are primarily coming,
- * And at what specific times of the day.
-
+  * For which specific primary care services, such as chronic, mental, and dental health services,
+  * The demographics of patients,
+  * From which specific zip codes patients are primarily coming,
+  * And at what specific times of the day.
 * Create an interactive dashboard with multiple tabs and graphs the user can adjust to explore the data. 
 * Must be user-friendly.
 * The specifics of the dashboard will be determined later by what trends we find in the data and the expectations communicated by our partner after the data is better understood. 
 * A few fields in the dashboard could include, different tabs specific to the trends we stated above:
- * Specific primary care services, such as chronic, mental, and dental health services,
- * The demographics of patients,
- * From which specific zip codes patients are primarily coming,
- * And at what specific times of the day.
+  * Specific primary care services, such as chronic, mental, and dental health services,
+  * The demographics of patients,
+  * From which specific zip codes patients are primarily coming,
+  * And at what specific times of the day.
 
 
 ## Pre-Mortem Analysis
