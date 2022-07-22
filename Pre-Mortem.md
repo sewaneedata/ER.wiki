@@ -1,6 +1,6 @@
 The following is a list of everything that could possibly go wrong in our project so that we can prepare for potential issues and work to address them ahead of time.
 
-# Issues with the data:
+# Issues with the data
 * Data does not show that ERs are being overused in the area.
 * Data does not provide enough information about ER overuse and is not adequate in addressing our issue:
   * No trends about how exactly ERs are being overused come up in the data analysis. Examples include:
@@ -9,17 +9,17 @@ The following is a list of everything that could possibly go wrong in our projec
     * We find that patients are using the ER for ACS and low acuity conditions despite being near a health clinic that provides help for that ACS or low acuity condition.
 * Data analysis is limited by the anonymization of zip codes.
 
-# Product Insufficiency:
+# Product Insufficiency
 * Interactive Dashboard is confusing and not user-friendly.
 * Interactive Dashboard poorly demonstrates data trends.
 * Interactive Dashboard is too general for the problem scope.
 
-# Time Management:
+# Time Management
 * Received data on week four; could not finish the project in time.
 * Not enough time to learn SQLite to effectively perform data analysis within the remaining 4 weeks.
 * Too much time spent on deliverables.
 
-# Communication:
+# Communication
 * Mentor, Myles Elledge, is not available enough.
 * Client, Jim Peterman, is not available enough.
 * Group does not effectively communicate (in general and during conflict).
