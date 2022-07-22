@@ -17,7 +17,6 @@ The following is a detailed list of specific goals and our criteria for evaluati
   * From which specific zip codes patients are primarily coming,
   * And at what specific times of the day.
 * Create an interactive dashboard with multiple tabs and graphs the user can adjust to explore the data. 
-* Must be user-friendly.
 * The specifics of the dashboard will be determined later by what trends we find in the data and the expectations communicated by our partner after the data is better understood. 
 * A few fields in the dashboard could include, different tabs specific to the trends we stated above:
   * Specific primary care services, such as chronic, mental, and dental health services,
