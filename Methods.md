@@ -1,4 +1,12 @@
-The interactive dashboard depicts our findings from the 2019 Tennessee Hospital Discharge data from patients in the South Cumberland Plateau. The data set was narrowed down to only include information on patients from the 12 zip codes of the Plateau. 
+The interactive dashboard depicts our findings from the 2019 Tennessee Hospital Discharge data from patients in the South Cumberland Plateau. 
+
+# Scrubbing/adjusting the data
+
+1. The data set was narrowed down to only include information on patients from the 12 zip codes of the Plateau (scp_data2).
+2. The columns were scrubbed, removing all columns that were deemed unnecessary to our data analysis based on our research questions.
+3. Columns were added to the data set (all of which is clearly outlined and explained in the "data_prep.R" script) that make code easier and more easily reproducible.
+
+# Investigating ER overuse
 
 Information on ER Overuse is derived from 3 columns: ER_Record_Flag, Patient_Zip, and Diag1-18. 
 
@@ -10,8 +18,15 @@ Information on ER Overuse is derived from 3 columns: ER_Record_Flag, Patient_Zip
 
   * **Diag1** is the main column we focused on, as it was the primary diagnosis of the entire patient visit. By using Diag1, we could determine which ER visits were instances of ER overuse. 
 
-We created vectors containing non-emergent ICD-10 codes and ACSC ICD-10 codes in order to compare emergency visits vs. ACSC/Non-Emergent.
+# Vectors
+
+We created vectors containing non-emergent ICD-10 codes and ACSC ICD-10 codes in order to compare appropriate ER visits vs. ER overuse visits.
 
 * The ACSC vector was created from documents from New York University and the UK’s Health Services and Delivery Research. 
 
 * The non-emergent vector contains information from the Division Of Medical Assistance and Human Services. This vector was scrubbed of any duplicates in the ACSC vector to avoid overlap.
+
+We created vectors of dental, mental health, and substance abuse conditions as well, so we could take a deeper dive into what types of conditions patients were visiting the ER for.
+
+* The mental health and substance abuse vectors were created in R using "for-loops".
+* The dental conditions vector was created by taking the dental codes from the document used to create the ACSC vector.
