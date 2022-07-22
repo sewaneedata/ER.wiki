@@ -2,9 +2,9 @@ The interactive dashboard depicts our findings from the 2019 Tennessee Hospital 
 
 # Scrubbing/adjusting the data
 
-1. The data set was narrowed down to only include information on patients from the 12 zip codes of the Plateau (scp_data2).
-2. The columns were scrubbed, removing all columns that were deemed unnecessary to our data analysis based on our research questions. We removed nearly 200 columns in this process.
-3. Columns were added to the data set (all of which is clearly outlined and explained in the "data_prep.R" script) that make code easier and more easily reproducible. We added around 12 new columns in this process.
+1. **"scp_data2":** The data set was narrowed down to only include information on patients from the 12 zip codes of the Plateau.
+2. **"data_scrub.R":** The columns were scrubbed, removing all columns that were deemed unnecessary to our data analysis based on our research questions. We removed nearly 200 columns in this process.
+3. **"prep_data.R":** Columns were added to the data set (all of which is clearly outlined and explained in the "prep_data.R" script) that make code easier and more easily reproducible. We added around 12 new columns in this process.
 
 # Investigating ER overuse
 
